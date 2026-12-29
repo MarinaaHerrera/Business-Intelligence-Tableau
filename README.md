@@ -12,5 +12,4 @@ To analyze 70+ years of natural disaster data (tornadoes and earthquakes) to ide
 * Categorized "Danger" levels to cap fatalities for better color-gradient visualization, making high-risk areas immediately identifiable for stakeholders.
 * Contrasted 2016 earthquake significance against historical tornado tracks to provide a multi-peril risk view.
 
-**Repository Structure:**
-* `Natural_Disaster_Geospatial_Analysis.pdf`: Full report featuring dashboard screenshots and technical step-by-step.
+**Status:** The dashboards and full report are not in this repository yet. This page summarizes the work until they are added.
